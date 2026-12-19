@@ -12,3 +12,4 @@ data/raw/
 octscreen.egg-info/
 STEP_BY_STEP.md
 show_proof.py
+.pytest_cache/
